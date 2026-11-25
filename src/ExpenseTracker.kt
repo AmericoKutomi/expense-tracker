@@ -2,16 +2,17 @@ class ExpenseTracker {
 
     private val expenses = mutableListOf<Expense>()
 
+    // Add a new expense to the list of expenses
     fun addExpense(expense: Expense) {
-        // Add a new expense to the list of expenses
         expenses.add(expense)
     }
 
+    // Remove one expense from the list by its index
     fun removeExpense(index: Int) {
-        // Remove one expense from the list by its index
         expenses.removeAt(index)
     }
 
+    // List all expenses
     fun listExpenses() {
         // if the list is empty, an information will be shown
         if (expenses.isEmpty()) {
@@ -27,11 +28,12 @@ class ExpenseTracker {
         println()
     }
 
+    // Calculate the sum of the amount of all expenses
     fun calculateTotal(): Double {
-        // Calculate the sum of the amount of all expenses
         return expenses.sumOf { it.amount }
     }
 
+    // Show a category per line with its total amount of expenses
     fun showCategorySummary() {
         // if the list is empty, an information will be shown
         if (expenses.isEmpty()) {

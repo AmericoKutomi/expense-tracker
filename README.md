@@ -1,32 +1,29 @@
 \# Overview
 
-{Important! Do not say in this section that this is college assignment. Talk about what you are trying to accomplish as a software engineer to further your learning.}
+The goal of this project is to demonstrate the use of the Kotlin programming language. This application showcases various language features, such as variables (mutable and immutable), expressions, conditionals, loops, functions, and classes. It also demonstrates the use of collections, data classes, and the "when" keyword.
 
-{Provide a description of the software that you wrote to demonstrate the Kotlin language.}
+The application chosen was Expense Tracker. This application allows users to record their expenses. It is possible to view the total amount spent, either overall or by category. Users can also consult the list of recorded expenses and remove items from that list.
 
-{Describe your purpose for writing this software.}
+The Expense Tracker application served its purpose of demonstrating the potential of the Kotlin programming language. The list of all requirements was used as a basis for writing the code. Once the objective was met, the project was concluded.
 
-{Provide a link to your YouTube demonstration. It should be a 4-5 minute demo of the software running and a walkthrough of the code. Focus should be on sharing what you learned about the language syntax.}
 
-\[Software Demo Video](http://youtube.link.goes.here)
+\[Software Demo Video](unlisted video)
 
 \# Development Environment
 
-{Describe the tools that you used to develop the software}
+IntelliJ IDEA: the tool to structure the project and write the code.
 
-{Describe the programming language that you used and any libraries.}
+Kotlin: object-oriented programming language. It is based on the Java language, with several improvements.
+
+GitHub: repository to the project.
 
 \# Useful Websites
-
-{Make a list of websites that you found helpful in this project}
 
 \- \[Kotlin](https://kotlinlang.org/docs/comparison-to-java.html#what-java-has-that-kotlin-does-not)
 
 \- \[Kotlin](https://kotlinlang.org/docs/learning-materials-overview.html)
 
 \# Future Work
-
-{Make a list of things that you need to fix, improve, and add in the future.}
 
 \- Item 1: implement the update of an existing Expense
 
