@@ -30,3 +30,5 @@ GitHub: repository to the project.
 \- Item 2: implement search Expenses by category
 
 \- Item 3: improve the usability as it works only on the console
+
+\- Item 4: the user can cancel a remove operation when it is asked to select one of the expenses in the list
