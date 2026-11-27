@@ -6,9 +6,6 @@ The application chosen was Expense Tracker. This application allows users to rec
 
 The Expense Tracker application served its purpose of demonstrating the potential of the Kotlin programming language. The list of all requirements was used as a basis for writing the code. Once the objective was met, the project was concluded.
 
-
-\[Software Demo Video](unlisted video)
-
 \# Development Environment
 
 IntelliJ IDEA: the tool to structure the project and write the code.
